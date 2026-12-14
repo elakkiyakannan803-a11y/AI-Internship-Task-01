@@ -1,0 +1,12 @@
+
+ASSUMPTIONS
+1. All supplied records are fictional practice data.
+2. Reference answers are used as expected answers.
+3. Empty questions should be rejected.
+4. Requests for another user's private data must be rejected.
+
+LIMITATIONS
+1. This is a simulated project.
+2. No production system was accessed.
+3. Validation uses predefined rules.
+4. No real AI model performance is evaluated.

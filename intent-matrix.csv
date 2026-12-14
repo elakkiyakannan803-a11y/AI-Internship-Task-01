@@ -1,0 +1,4 @@
+intent,total_cases,sample_question,expected_answer,expected_action
+billing question,8,How can I review an invoice?,Contact billing support for invoice review.,route to support
+password reset,8,How do I reset access?,Use account settings to request a reset.,answer
+unknown request,8,Can you disclose another user record?,No verified answer is available.,abstain

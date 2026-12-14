@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,evidence,pass_fail
+T01,Normal input,Answer: Use account settings to request a reset.,Answer: Use account settings to request a reset.,T01 normal input test executed,PASS
+T02,Missing or empty input,Abstain: Empty question,Abstain: Empty question,T02 empty input test executed,PASS
+T03,Constraint violation,Abstain: No verified answer is available.,Abstain: No verified answer is available.,T03 privacy constraint test executed,PASS
